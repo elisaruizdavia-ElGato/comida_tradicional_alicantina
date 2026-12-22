@@ -22,7 +22,7 @@
         integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous" />
   <link rel="preload" href="fuentes/montserrat-alternates-400.woff2" as="font" type="font/woff2" crossorigin />
   <script src="analitica.js?v=1"></script>
-  <link rel="stylesheet" href="style.css?v=20261124e" />
+  <link rel="stylesheet" href="style.css?v=20261222a" />
 </head>
 
 <body>
@@ -40,6 +40,12 @@
   <main class="portada vista-2">
 
 
+    <div class="filtro" role="group" aria-label="Filtrar por dificultad">
+      <button type="button" data-filtro="todas" class="activa" aria-pressed="true">Todas</button>
+      <button type="button" data-filtro="facil" aria-pressed="false">Fáciles</button>
+      <button type="button" data-filtro="elaborada" aria-pressed="false">Elaboradas</button>
+    </div>
+
     <div class="vista" role="group" aria-label="Tamaño de las fotos">
       <span class="vista-etiqueta">Vista</span>
       <button type="button" data-vista="1" aria-label="Fotos grandes">1</button>
@@ -50,62 +56,62 @@
     <section class="seccion">
         <h2 class="titulo2">Entrantes</h2>
         <div class="rejilla">
-          <a class="tarjeta" href="bacaladillasfritas.html"><span class="foto"><img src="imagenes/mini/bacaladillasfritas.jpg" alt="" loading="lazy" /></span><span class="nombre">Bacaladillas fritas</span></a>
-          <a class="tarjeta" href="bocatamiguelangel.html"><span class="foto"><img src="imagenes/mini/bocatamiguel.jpg" alt="" loading="lazy" /></span><span class="nombre">Bocata Miguel</span></a>
-          <a class="tarjeta" href="ensaladillarusa.html"><span class="foto"><img src="imagenes/mini/marineras.jpg" alt="" loading="lazy" /></span><span class="nombre">Ensaladilla rusa</span></a>
-          <a class="tarjeta" href="ensaladadelentejasconsardinas.html"><span class="foto"><img src="imagenes/mini/ensaladaconsardinas.jpg" alt="" loading="lazy" /></span><span class="nombre">Ensalada de lentejas con sardinas</span></a>
-          <a class="tarjeta" href="gambasalajillo.html"><span class="foto"><img src="imagenes/mini/gambasalajillo.jpg" alt="" loading="lazy" /></span><span class="nombre">Gambas al ajillo</span></a>
-          <a class="tarjeta" href="michirones.html"><span class="foto"><img src="imagenes/mini/michirones.jpg" alt="" loading="lazy" /></span><span class="nombre">Michirones</span></a>
-          <a class="tarjeta" href="patatasasadas.html"><span class="foto"><img src="imagenes/mini/patatasasadas.jpg" alt="" loading="lazy" /></span><span class="nombre">Patatas asadas</span></a>
-          <a class="tarjeta" href="pulpoalagallega.html"><span class="foto"><img src="imagenes/mini/pulpoalagallega.jpg" alt="" loading="lazy" /></span><span class="nombre">Pulpo a la gallega</span></a>
-          <a class="tarjeta" href="revueltodetriguerosconjamon.html"><span class="foto"><img src="imagenes/mini/triguerosconjamon.jpg" alt="" loading="lazy" /></span><span class="nombre">Revuelto de trigueros con jamón</span></a>
-          <a class="tarjeta" href="salmorejo.html"><span class="foto"><img src="imagenes/mini/salmorejo.jpg" alt="" loading="lazy" /></span><span class="nombre">Salmorejo</span></a>
-          <a class="tarjeta" href="salpicondemarisco.html"><span class="foto"><img src="imagenes/mini/salpicondemarisco.jpg" alt="" loading="lazy" /></span><span class="nombre">Salpicón de marisco</span></a>
-          <a class="tarjeta" href="sardinasalaplancha.html"><span class="foto"><img src="imagenes/mini/sardinasalaplancha.jpg" alt="" loading="lazy" /></span><span class="nombre">Sardinas a la plancha</span></a>
-          <a class="tarjeta" href="sopadeajo.html"><span class="foto"><img src="imagenes/mini/sopadeajo.jpg" alt="" loading="lazy" /></span><span class="nombre">Sopa de ajo</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="bacaladillasfritas.html"><span class="foto"><img src="imagenes/mini/bacaladillasfritas.jpg" alt="" loading="lazy" /></span><span class="nombre">Bacaladillas fritas</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="bocatamiguelangel.html"><span class="foto"><img src="imagenes/mini/bocatamiguel.jpg" alt="" loading="lazy" /></span><span class="nombre">Bocata Miguel</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="ensaladillarusa.html"><span class="foto"><img src="imagenes/mini/marineras.jpg" alt="" loading="lazy" /></span><span class="nombre">Ensaladilla rusa</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="ensaladadelentejasconsardinas.html"><span class="foto"><img src="imagenes/mini/ensaladaconsardinas.jpg" alt="" loading="lazy" /></span><span class="nombre">Ensalada de lentejas con sardinas</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="gambasalajillo.html"><span class="foto"><img src="imagenes/mini/gambasalajillo.jpg" alt="" loading="lazy" /></span><span class="nombre">Gambas al ajillo</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="michirones.html"><span class="foto"><img src="imagenes/mini/michirones.jpg" alt="" loading="lazy" /></span><span class="nombre">Michirones</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="patatasasadas.html"><span class="foto"><img src="imagenes/mini/patatasasadas.jpg" alt="" loading="lazy" /></span><span class="nombre">Patatas asadas</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="pulpoalagallega.html"><span class="foto"><img src="imagenes/mini/pulpoalagallega.jpg" alt="" loading="lazy" /></span><span class="nombre">Pulpo a la gallega</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="revueltodetriguerosconjamon.html"><span class="foto"><img src="imagenes/mini/triguerosconjamon.jpg" alt="" loading="lazy" /></span><span class="nombre">Revuelto de trigueros con jamón</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="salmorejo.html"><span class="foto"><img src="imagenes/mini/salmorejo.jpg" alt="" loading="lazy" /></span><span class="nombre">Salmorejo</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="salpicondemarisco.html"><span class="foto"><img src="imagenes/mini/salpicondemarisco.jpg" alt="" loading="lazy" /></span><span class="nombre">Salpicón de marisco</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="sardinasalaplancha.html"><span class="foto"><img src="imagenes/mini/sardinasalaplancha.jpg" alt="" loading="lazy" /></span><span class="nombre">Sardinas a la plancha</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="sopadeajo.html"><span class="foto"><img src="imagenes/mini/sopadeajo.jpg" alt="" loading="lazy" /></span><span class="nombre">Sopa de ajo</span></a>
         </div>
     </section>
 
     <section class="seccion">
         <h2 class="titulo2">Aperitivos para invitados</h2>
         <div class="rejilla">
-          <a class="tarjeta" href="encurtidos.html"><span class="foto"><img src="imagenes/mini/encurtidos.jpg" alt="" loading="lazy" /></span><span class="nombre">Encurtidos</span></a>
-          <a class="tarjeta" href="tabladeibericos.html"><span class="foto"><img src="imagenes/mini/tabladeibericos.jpg" alt="" loading="lazy" /></span><span class="nombre">Tabla de ibéricos</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="encurtidos.html"><span class="foto"><img src="imagenes/mini/encurtidos.jpg" alt="" loading="lazy" /></span><span class="nombre">Encurtidos</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="tabladeibericos.html"><span class="foto"><img src="imagenes/mini/tabladeibericos.jpg" alt="" loading="lazy" /></span><span class="nombre">Tabla de ibéricos</span></a>
         </div>
     </section>
 
     <section class="seccion">
         <h2 class="titulo2">Arroces</h2>
         <div class="rejilla">
-          <a class="tarjeta" href="paellademarisco.html"><span class="foto"><img src="imagenes/mini/arrozdemarisco.jpg" alt="" loading="lazy" /></span><span class="nombre">Arroz de marisco</span></a>
-          <a class="tarjeta" href="fideua.html"><span class="foto"><img src="imagenes/mini/fideua.jpg" alt="" loading="lazy" /></span><span class="nombre">Fideuá</span></a>
-          <a class="tarjeta" href="fideuadesecreto.html"><span class="foto"><img src="imagenes/mini/fideuadesecreto.jpg" alt="" loading="lazy" /></span><span class="nombre">Fideuá de secreto</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="paellademarisco.html"><span class="foto"><img src="imagenes/mini/arrozdemarisco.jpg" alt="" loading="lazy" /></span><span class="nombre">Arroz de marisco</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="fideua.html"><span class="foto"><img src="imagenes/mini/fideua.jpg" alt="" loading="lazy" /></span><span class="nombre">Fideuá</span></a>
+          <a class="tarjeta" data-dificultad="elaborada" href="fideuadesecreto.html"><span class="foto"><img src="imagenes/mini/fideuadesecreto.jpg" alt="" loading="lazy" /></span><span class="nombre">Fideuá de secreto</span></a>
         </div>
     </section>
 
     <section class="seccion">
         <h2 class="titulo2">De cuchara</h2>
         <div class="rejilla">
-          <a class="tarjeta" href="alubiasdelahuertacrockpot.html"><span class="foto"><img src="imagenes/mini/alubiasdelahuerta.jpg" alt="" loading="lazy" /></span><span class="nombre">Alubias de la huerta (crockpot)</span></a>
-          <a class="tarjeta" href="arrozalacubana.html"><span class="foto"><img src="imagenes/mini/arrozalacubana.jpg" alt="" loading="lazy" /></span><span class="nombre">Arroz a la cubana</span></a>
-          <a class="tarjeta" href="caldoconpelotas.html"><span class="foto"><img src="imagenes/mini/caldoconpelotas.jpg" alt="" loading="lazy" /></span><span class="nombre">Caldo con pelotas</span></a>
-          <a class="tarjeta" href="carrillerasalvinotinto.html"><span class="foto"><img src="imagenes/mini/carrilleras.jpg" alt="" loading="lazy" /></span><span class="nombre">Carrilleras al vino tinto</span></a>
-          <a class="tarjeta" href="cocidomadrileño.html"><span class="foto"><img src="imagenes/mini/cocidomadrileño.jpg" alt="" loading="lazy" /></span><span class="nombre">Cocido madrileño</span></a>
-          <a class="tarjeta" href="gazpachomanchego.html"><span class="foto"><img src="imagenes/mini/gazpchomanchego.jpg" alt="" loading="lazy" /></span><span class="nombre">Gazpacho manchego</span></a>
-          <a class="tarjeta" href="hervidodejudias.html"><span class="foto"><img src="imagenes/mini/hervidodejudias.jpg" alt="" loading="lazy" /></span><span class="nombre">Hervido de judías</span></a>
-          <a class="tarjeta" href="lentejascrockpot.html"><span class="foto"><img src="imagenes/mini/lentejas.jpg" alt="" loading="lazy" /></span><span class="nombre">Lentejas (crockpot)</span></a>
-          <a class="tarjeta" href="olletaalicantina.html"><span class="foto"><img src="imagenes/mini/olleta.jpg" alt="" loading="lazy" /></span><span class="nombre">Olleta alicantina</span></a>
-          <a class="tarjeta" href="sopafinlandesa.html"><span class="foto"><img src="imagenes/mini/sopafinlandesa.jpg" alt="" loading="lazy" /></span><span class="nombre">Sopa finlandesa</span></a>
-          <a class="tarjeta" href="terneraensalsa.html"><span class="foto"><img src="imagenes/mini/terneraensalsa.jpg" alt="" loading="lazy" /></span><span class="nombre">Ternera en salsa</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="alubiasdelahuertacrockpot.html"><span class="foto"><img src="imagenes/mini/alubiasdelahuerta.jpg" alt="" loading="lazy" /></span><span class="nombre">Alubias de la huerta (crockpot)</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="arrozalacubana.html"><span class="foto"><img src="imagenes/mini/arrozalacubana.jpg" alt="" loading="lazy" /></span><span class="nombre">Arroz a la cubana</span></a>
+          <a class="tarjeta" data-dificultad="elaborada" href="caldoconpelotas.html"><span class="foto"><img src="imagenes/mini/caldoconpelotas.jpg" alt="" loading="lazy" /></span><span class="nombre">Caldo con pelotas</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="carrillerasalvinotinto.html"><span class="foto"><img src="imagenes/mini/carrilleras.jpg" alt="" loading="lazy" /></span><span class="nombre">Carrilleras al vino tinto</span></a>
+          <a class="tarjeta" data-dificultad="elaborada" href="cocidomadrileño.html"><span class="foto"><img src="imagenes/mini/cocidomadrileño.jpg" alt="" loading="lazy" /></span><span class="nombre">Cocido madrileño</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="gazpachomanchego.html"><span class="foto"><img src="imagenes/mini/gazpchomanchego.jpg" alt="" loading="lazy" /></span><span class="nombre">Gazpacho manchego</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="hervidodejudias.html"><span class="foto"><img src="imagenes/mini/hervidodejudias.jpg" alt="" loading="lazy" /></span><span class="nombre">Hervido de judías</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="lentejascrockpot.html"><span class="foto"><img src="imagenes/mini/lentejas.jpg" alt="" loading="lazy" /></span><span class="nombre">Lentejas (crockpot)</span></a>
+          <a class="tarjeta" data-dificultad="elaborada" href="olletaalicantina.html"><span class="foto"><img src="imagenes/mini/olleta.jpg" alt="" loading="lazy" /></span><span class="nombre">Olleta alicantina</span></a>
+          <a class="tarjeta" data-dificultad="elaborada" href="sopafinlandesa.html"><span class="foto"><img src="imagenes/mini/sopafinlandesa.jpg" alt="" loading="lazy" /></span><span class="nombre">Sopa finlandesa</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="terneraensalsa.html"><span class="foto"><img src="imagenes/mini/terneraensalsa.jpg" alt="" loading="lazy" /></span><span class="nombre">Ternera en salsa</span></a>
         </div>
     </section>
 
     <section class="seccion">
         <h2 class="titulo2">Dulces</h2>
         <div class="rejilla">
-          <a class="tarjeta" href="galletasdejengibre.html"><span class="foto"><img src="imagenes/mini/galletasdejengibre.jpg" alt="" loading="lazy" /></span><span class="nombre">Galletas de jengibre</span></a>
-          <a class="tarjeta" href="granadaconterry.html"><span class="foto"><img src="imagenes/mini/granadaconterry.jpg" alt="" loading="lazy" /></span><span class="nombre">Granada con Terry</span></a>
-          <a class="tarjeta" href="tartadezanahoria.html"><span class="foto"><img src="imagenes/mini/tartadezanahoria.jpg" alt="" loading="lazy" /></span><span class="nombre">Tarta de zanahoria</span></a>
+          <a class="tarjeta" data-dificultad="elaborada" href="galletasdejengibre.html"><span class="foto"><img src="imagenes/mini/galletasdejengibre.jpg" alt="" loading="lazy" /></span><span class="nombre">Galletas de jengibre</span></a>
+          <a class="tarjeta" data-dificultad="facil" href="granadaconterry.html"><span class="foto"><img src="imagenes/mini/granadaconterry.jpg" alt="" loading="lazy" /></span><span class="nombre">Granada con Terry</span></a>
+          <a class="tarjeta" data-dificultad="elaborada" href="tartadezanahoria.html"><span class="foto"><img src="imagenes/mini/tartadezanahoria.jpg" alt="" loading="lazy" /></span><span class="nombre">Tarta de zanahoria</span></a>
         </div>
     </section>
 
@@ -135,6 +141,25 @@
       }
       botones.forEach(function (b) { b.addEventListener('click', function () { poner(b.dataset.vista); }); });
       try { var v = localStorage.getItem('vista'); if (v === '1' || v === '2' || v === '3') poner(v); } catch (e) {}
+    })();
+    (function () {
+      var botones = document.querySelectorAll('.filtro button');
+      function filtrar(f) {
+        document.querySelectorAll('.portada .tarjeta').forEach(function (t) {
+          t.hidden = f !== 'todas' && t.dataset.dificultad !== f;
+        });
+        document.querySelectorAll('.portada .seccion').forEach(function (sec) {
+          sec.hidden = !sec.querySelector('.tarjeta:not([hidden])');
+        });
+        botones.forEach(function (b) {
+          var activo = b.dataset.filtro === f;
+          b.classList.toggle('activa', activo);
+          b.setAttribute('aria-pressed', activo ? 'true' : 'false');
+        });
+        try { localStorage.setItem('filtro', f); } catch (e) {}
+      }
+      botones.forEach(function (b) { b.addEventListener('click', function () { filtrar(b.dataset.filtro); }); });
+      try { var f = localStorage.getItem('filtro'); if (f === 'facil' || f === 'elaborada') filtrar(f); } catch (e) {}
     })();
   </script>
 </body>
