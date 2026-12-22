@@ -41,9 +41,8 @@
 
 
     <div class="filtro" role="group" aria-label="Filtrar por dificultad">
-      <button type="button" data-filtro="todas" class="activa" aria-pressed="true">Todas</button>
-      <button type="button" data-filtro="facil" aria-pressed="false">Fáciles</button>
-      <button type="button" data-filtro="elaborada" aria-pressed="false">Elaboradas</button>
+      <button type="button" data-filtro="facil" class="activa" aria-pressed="true">Fáciles</button>
+      <button type="button" data-filtro="elaborada" class="activa" aria-pressed="true">Elaboradas</button>
     </div>
 
     <div class="vista" role="group" aria-label="Tamaño de las fotos">
@@ -144,22 +143,30 @@
     })();
     (function () {
       var botones = document.querySelectorAll('.filtro button');
-      function filtrar(f) {
+      function aplicar() {
+        var activos = {};
+        botones.forEach(function (b) {
+          var on = b.classList.contains('activa');
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+          if (on) activos[b.dataset.filtro] = true;
+        });
         document.querySelectorAll('.portada .tarjeta').forEach(function (t) {
-          t.hidden = f !== 'todas' && t.dataset.dificultad !== f;
+          t.hidden = !activos[t.dataset.dificultad];
         });
         document.querySelectorAll('.portada .seccion').forEach(function (sec) {
           sec.hidden = !sec.querySelector('.tarjeta:not([hidden])');
         });
-        botones.forEach(function (b) {
-          var activo = b.dataset.filtro === f;
-          b.classList.toggle('activa', activo);
-          b.setAttribute('aria-pressed', activo ? 'true' : 'false');
-        });
-        try { localStorage.setItem('filtro', f); } catch (e) {}
       }
-      botones.forEach(function (b) { b.addEventListener('click', function () { filtrar(b.dataset.filtro); }); });
-      try { var f = localStorage.getItem('filtro'); if (f === 'facil' || f === 'elaborada') filtrar(f); } catch (e) {}
+      botones.forEach(function (b) {
+        b.addEventListener('click', function () {
+          // Siempre queda al menos uno encendido
+          if (b.classList.contains('activa') &&
+              document.querySelectorAll('.filtro button.activa').length === 1) return;
+          b.classList.toggle('activa');
+          aplicar();
+        });
+      });
+      aplicar();
     })();
   </script>
 </body>
